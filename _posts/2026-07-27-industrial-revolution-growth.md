@@ -118,6 +118,8 @@ To close, I'll note that the Industrial Revolution is not the only precedent for
 
 In other words, just as the Industrial Revolution was characterized by relatively common "good years" becoming more common and "bad years" becoming less common, so too was the agricultural revolution probably characterized more by "good years" becoming more common, relative to bad years. In neither case did short run growth rates probably surprise their contemporary observers by dramatically accelerating relative to precedents at the time.
 
+*Related: [How fast do economies 100 years behind the frontier grow?](https://mattsclancy.github.io/2026/11/29/catch-up-growth-rates.html) looks at how fast countries that were a century behind the US have grown, as a reference for "a century of progress in a decade."*
+
 ## Reproducing this analysis
 
 The full code and data are in the [growth-acceleration](https://github.com/mattsclancy/growth-acceleration) repository.
