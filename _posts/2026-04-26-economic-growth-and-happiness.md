@@ -74,3 +74,5 @@ pip install pandas numpy matplotlib scipy statsmodels openpyxl
 *Related: [Income and Happiness Across 156 Countries](https://mattsclancy.github.io/2026/04/22/easterlin-paradox.html) documents the income-level relationship this analysis builds on — the cross-country scatter, within-country trendlines, and two-way fixed effects.*
 
 *Related: [Have our expectations outpaced economic growth?](https://mattsclancy.github.io/2026/04/12/happiness-is-reality-minus-expectations.html) uses GSS data to examine how perceptions of financial wellbeing have shifted relative to income thresholds over 50 years.*
+
+*Related: [Does living through fast growth make people more optimistic about technology?](https://mattsclancy.github.io/2026/12/13/growth-experience-technology-optimism.html) asks whether people who experienced faster growth over their lifetime are more positive about technology, science and AI, comparing generations within the same country and survey, and rules out large effects while leaving small ones possible.*
