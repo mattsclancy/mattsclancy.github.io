@@ -138,3 +138,5 @@ Method: Besley, Timothy, Christopher Dann and Sacha Dray (2026), "Growth Experie
 *Related: [How fast do economies 100 years behind the frontier grow?](https://mattsclancy.github.io/2026/11/29/catch-up-growth-rates.html) documents the catch-up growth episodes (South Korea, Taiwan, China) that produce the largest differences in lifetime growth experience used here.*
 
 *Related: [Income, Happiness, and Trust in Government Since 2016](https://mattsclancy.github.io/2026/08/30/gss-income-happiness-divergence.html) looks at trust in government, the outcome Besley, Dann and Dray link to growth experience, by income group in the US.*
+
+*Related: [Does living through technological change make people more optimistic about technology?](https://mattsclancy.github.io/2026/12/23/technological-change-experience-optimism.html) follows up this post by replacing GDP growth with TFP growth, the spread of electricity, phones and the internet, and gains in life expectancy, and finds the same null.*
