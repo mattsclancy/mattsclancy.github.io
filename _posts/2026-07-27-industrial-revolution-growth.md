@@ -120,6 +120,8 @@ In other words, just as the Industrial Revolution was characterized by relativel
 
 *Related: [How fast do economies 100 years behind the frontier grow?](https://mattsclancy.github.io/2026/11/29/catch-up-growth-rates.html) looks at how fast countries that were a century behind the US have grown, as a reference for "a century of progress in a decade."*
 
+*Related: [Should we track AI's impact with energy and industrial output instead of GDP?](https://mattsclancy.github.io/2026/12/29/non-gdp-growth-measures.html) asks whether energy, electricity and industrial output would register an explosive-growth scenario that GDP misses, and how those measures relate to wellbeing.*
+
 ## Reproducing this analysis
 
 The full code and data are in the [growth-acceleration](https://github.com/mattsclancy/growth-acceleration) repository.

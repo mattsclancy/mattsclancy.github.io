@@ -133,3 +133,5 @@ Clancy, Matt. 2026. "How fast do economies 100 years behind the frontier grow?" 
 Data: Feenstra, Robert C., Robert Inklaar and Marcel P. Timmer (2015), "The Next Generation of the Penn World Table," *American Economic Review*, 105(10), 3150–3182.
 
 *Related: [Does living through fast growth make people more optimistic about technology?](https://mattsclancy.github.io/2026/12/13/growth-experience-technology-optimism.html) asks whether people who lived through catch-up growth like South Korea's and China's are more positive about technology than generations that did not, and rules out large effects while leaving small ones possible.*
+
+*Related: [Should we track AI's impact with energy and industrial output instead of GDP?](https://mattsclancy.github.io/2026/12/29/non-gdp-growth-measures.html) repeats the far-from-frontier growth comparison for energy, electricity and industrial output, finding fast years several times more common than for GDP but no century-in-a-decade growth outside resource booms.*
